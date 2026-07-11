@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-main: #3b82f6; /* Prelepa plava pozadina sa tvoje slike */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: var(--bg-main);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Skidamo sva ograničenja koja je Vite fabrički stavio */
+#root {
+  width: 100vw !important;
+  min-height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  text-align: left !important;
+  display: block !important;
+}
